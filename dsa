@@ -1,0 +1,17 @@
+data structures-data structure is about how data can be stored in different structures
+a data structure is a way to store data
+algorithm is about how to solve different problems,often by searching through and manipulating data structures.
+an algorithm is a set of step by step instruction to solve a given problem or achieve a specific goal
+types of data structures
+primitive-these are basic data structures provided by programming languages to represent single value,such as integers,flaoting-point.
+abstract-these are higher-level data structures that are built using primitive data types and provide more complex and specialized operations.
+example- arrays,linked list,stacks,queues,trees and graphs.
+DSA- array is a data struture used to store multiple elements
+arrays are used by many algorithms
+arrays are indexed
+example:
+ my_array=[7,12,9,4,11]
+ print(my_array[0])
+ list-it is a built in dynamic array which can store elements of different datatypes.
+ list stores references to the objects rather than storing the actual data itself
+ 
